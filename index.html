@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="ko" data-ads="off">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>2026 고향사랑기부 20만원 계산기 | 연말정산 환급액 계산</title>
+<meta name="description" content="총급여만 입력하면 3초 만에 끝. 2026년 귀속 고향사랑기부제 세액공제(10만원 100%·20만원 44%), 연금저축·IRP 900만원 한도, 12월 카드 소득공제까지 한 번에 계산합니다. 로그인 없음." />
+<link rel="canonical" href="https://rejoice0809.github.io/product-work/" />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="theme-color" content="#1B2A4A" />
+<link rel="icon" href="data:," />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="2026 고향사랑기부 20만원 계산기 | 연말정산 환급액" />
+<meta property="og:description" content="10만원 vs 20만원, 연금저축·IRP 900만원, 12월 카드 공제까지 3초 계산." />
+<meta property="og:url" content="https://rejoice0809.github.io/product-work/" />
+<meta property="og:image" content="https://rejoice0809.github.io/product-work/assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="고향사랑기부 20만원 세액공제 비교표 — 2026 연말정산 환급 계산기" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<!-- 애드센스: 배포 시 플레이스홀더를 치환한다. 저장소에는 실제 ID를 커밋하지 않는다. -->
+<meta name="ads-client" content="ca-pub-XXXXXXXXXXXXXXXX" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="modulepreload" href="calc.js" />
+<script type="module" src="app.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "고향사랑기부 20만원을 내면 세금을 얼마나 돌려받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2026년 1월 1일 이후 기부분부터 10만원까지는 전액, 10만원 초과 20만원 이하 구간은 44%(지방소득세 포함)가 세액공제됩니다. 20만원을 기부하면 14만4천원(10만원 + 10만원의 44%)이 공제되고, 답례품은 기부액의 30% 이내인 최대 6만원입니다. 다만 결정세액을 한도로 하며 초과분은 이월되지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "10만원과 20만원 중 어느 쪽이 유리한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "원금 대비 효율은 10만원이 높습니다. 10만원은 세액공제 10만원과 답례품 3만원으로 총 13만원, 순혜택 3만원입니다. 20만원은 세액공제 14만4천원과 답례품 6만원으로 총 20만4천원, 순혜택 4천원입니다. 절대 혜택은 20만원이 크지만 20만원을 넘는 금액은 1만원당 4,650원만 돌아와 순손실이 됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "주민등록상 주소지 지자체에도 기부할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "기부할 수 없습니다. 주민등록 기준 거주하는 광역자치단체와 기초자치단체 모두 제외되며, 그 밖의 지방자치단체에만 기부할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "연금저축과 IRP는 얼마까지 세액공제되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "연금저축은 연 600만원, 연금저축과 IRP를 합산하면 연 900만원까지 공제됩니다. 총급여 5,500만원 이하는 16.5%, 초과는 13.2%(지방소득세 포함)입니다. 900만원을 모두 채우면 각각 148만5천원, 118만8천원의 세금이 줄어듭니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2026년 12월 31일 이후에 납입하면 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2026년 귀속 세액공제를 받으려면 2026년 12월 31일까지 기부와 납입이 완료되어야 합니다. 2027년 1월 납입분은 2027년 귀속으로 넘어갑니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결정세액이 적으면 세액공제를 못 받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "세액공제는 결정세액을 한도로 하므로, 공제액이 결정세액보다 크면 결정세액까지만 줄어들고 남는 금액은 사라집니다. 고향사랑기부금과 연금계좌 공제 모두 다음 해로 이월되지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "신용카드 소득공제는 얼마부터 받을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "총급여의 25%를 넘게 쓴 금액부터 공제됩니다. 초과분에 신용카드 15%, 체크카드·현금영수증 30%, 전통시장·대중교통 40%가 적용되며, 기본 한도는 총급여 7,000만원 이하 300만원, 초과 250만원입니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026 연말정산 · 고향사랑기부 환급 계산기",
+  "url": "https://rejoice0809.github.io/product-work/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "inLanguage": "ko-KR",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#inputs">계산기로 바로 가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <h1>2026 연말정산 · 고향사랑기부 환급 계산기</h1>
+    <p class="meta">
+      <span class="badge badge-navy">2026년 귀속 기준</span>
+      <span>마지막 업데이트 <time datetime="2026-12-06">2026.12.06</time></span>
+    </p>
+    <p class="lead">총급여만 넣으면 고향사랑기부제 20만원 계산기, 연금저축·IRP, 12월 카드 공제까지 바로 계산해요. 로그인 없음.</p>
+  </div>
+</header>
+
+<main class="wrap layout">
+  <!-- S1 입력 카드: 총급여 -->
+  <section id="inputs" class="card input-card gross-card" aria-labelledby="inputs-h">
+    <h2 id="inputs-h" class="sr-only">총급여 입력</h2>
+    <div class="field">
+        <label for="grossSalary">총급여 (만 원)</label>
+        <div class="with-unit">
+          <input id="grossSalary" name="grossSalary" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" aria-describedby="grossSalary-hint grossSalary-msg" />
+          <span class="unit" aria-hidden="true">만 원</span>
+        </div>
+        <input id="grossSalary-range" type="range" min="0" max="20000" step="100" aria-label="총급여 슬라이더 (만 원)" />
+        <p id="grossSalary-hint" class="hint">연봉에서 비과세(식대 등)를 뺀 금액</p>
+        <p id="grossSalary-msg" class="msg" role="alert"></p>
+      </div>
+
+  </section>
+
+  <!-- C1 고향사랑 비교표 -->
+  <section id="compare" class="card" aria-labelledby="compare-h">
+    <h2 id="compare-h">고향사랑기부 10만 vs 20만 비교</h2>
+    <div class="table-wrap">
+    <table class="compare">
+      <caption>단위: 만 원 · 2026년 기부분 · 세액공제는 지방소득세 포함 · 답례품은 기부액의 30% 가정</caption>
+      <thead>
+      <tr>
+        <th scope="col">기부금</th>
+        <th scope="col">세액공제</th>
+        <th scope="col">실효율</th>
+        <th scope="col">답례품</th>
+        <th scope="col">총혜택</th>
+        <th scope="col">순혜택</th>
+      </tr>
+      </thead>
+      <tbody id="compare-body"></tbody>
+    </table>
+    </div>
+    <p class="loss-note"><strong>20만 원 초과분은 1만 원당 세금 1,650원 + 답례품 3,000원, 합계 4,650원만 돌아와 순손실이에요.</strong></p>
+    <p class="hint">10만 원까지는 전액(100%), 10만~20만 원 구간은 44%, 20만 원 초과분은 16.5%가 공제돼요. 공식 안내의 ‘20만 원 → 14.4만 원’은 반올림 표현이에요.</p>
+    <details class="exact">
+    <summary>원 단위 정확액 보기</summary>
+    <div class="table-wrap">
+      <table class="compare compact">
+      <caption>원 단위 정확액 (원 단위 절사)</caption>
+      <thead>
+        <tr><th scope="col">기부금</th><th scope="col">소득세 공제</th><th scope="col">지방소득세</th><th scope="col">합계</th><th scope="col">순혜택</th></tr>
+      </thead>
+      <tbody id="compare-exact"></tbody>
+      </table>
+    </div>
+    </details>
+    <p class="cta"><a href="https://blog.naver.com/rejoice0809/224506132077" target="_blank" rel="noopener">우리 지역 이벤트도 확인하기 →</a></p>
+  </section>
+
+  <!-- S1 입력 카드: 선택 입력 -->
+  <section id="more-inputs" class="card input-card opt-card" aria-labelledby="more-h">
+    <h2 id="more-h">내 상황 더 넣기 (선택)</h2>
+      <div class="field">
+        <label for="finalTax">예상 결정세액 (만 원, 선택)</label>
+        <div class="with-unit">
+          <input id="finalTax" name="finalTax" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="모르면 비워 두세요" aria-describedby="finalTax-hint finalTax-msg" />
+          <span class="unit" aria-hidden="true">만 원</span>
+        </div>
+        <p id="finalTax-hint" class="hint">작년 원천징수영수증의 ‘결정세액’ 또는 홈택스 미리보기 값을 넣으면 한도까지 반영해요.</p>
+        <p id="finalTax-msg" class="msg" role="alert"></p>
+      </div>
+
+      <div class="field">
+        <label for="donation">올해 고향사랑기부 누적액 (만 원)</label>
+        <div class="with-unit">
+          <input id="donation" name="donation" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" aria-describedby="donation-msg" />
+          <span class="unit" aria-hidden="true">만 원</span>
+        </div>
+        <p id="donation-msg" class="msg" role="alert"></p>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="pension">연금저축 납입액 (만 원)</label>
+          <div class="with-unit">
+            <input id="pension" name="pension" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" aria-describedby="pension-msg" />
+            <span class="unit" aria-hidden="true">만 원</span>
+          </div>
+          <p id="pension-msg" class="msg" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="irp">IRP 납입액 (만 원)</label>
+          <div class="with-unit">
+            <input id="irp" name="irp" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" aria-describedby="irp-msg" />
+            <span class="unit" aria-hidden="true">만 원</span>
+          </div>
+          <p id="irp-msg" class="msg" role="alert"></p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="reset" class="btn btn-ghost">입력 초기화</button>
+      </div>
+  </section>
+
+    <!-- R1 결과 요약 카드 -->
+    <section id="summary" class="card result-card" aria-labelledby="summary-h">
+      <h2 id="summary-h">결과 요약</h2>
+      <div id="summary-live" aria-live="polite" aria-atomic="true">
+        <p id="empty-state" class="empty" hidden>총급여를 입력하면 바로 계산돼요</p>
+        <div id="result-body">
+          <p class="headline" id="headline">계산 중이에요…</p>
+          <p class="subline">
+            <span id="subline"></span>
+            <span id="cap-badge" class="badge badge-amber" hidden></span>
+          </p>
+          <ul class="detail-lines" id="detail-lines">
+            <li><span>고향사랑기부</span><strong id="d-donation">—</strong></li>
+            <li><span>연금저축·IRP</span><strong id="d-pension">—</strong></li>
+            <li class="muted"><span>12월 카드 (참고·소득공제)</span><strong id="d-card">—</strong></li>
+          </ul>
+          <p id="excess-line" class="excess" hidden></p>
+          <p class="current" id="current-line"></p>
+          <details class="exact">
+            <summary>원 단위 정확액 보기</summary>
+            <dl id="exact-list"></dl>
+          </details>
+        </div>
+        <p id="zero-tax" class="zero-tax" hidden>공제받을 결정세액이 없어 실제 절세는 0원입니다. 아래 카드 가이드는 참고하세요.</p>
+      </div>
+      <div id="finaltax-help" class="notice">
+        결정세액을 모르면 홈택스 &gt; 연말정산 미리보기 또는 작년 근로소득 원천징수영수증의 ‘결정세액’을 확인하세요.
+        <a href="https://hometax.go.kr" target="_blank" rel="noopener">홈택스 바로가기</a>
+      </div>
+      <ol class="notices notices-main">
+        <li>이 계산기는 <strong>2026년 귀속 세법 기준 참고용 시뮬레이션</strong>입니다. 세무 자문이 아니며, 실제 공제·환급액은 개인의 소득·공제 항목·결정세액에 따라 달라집니다.</li>
+        <li>고향사랑기부금은 <strong>주민등록상 주소지의 광역자치단체와 기초자치단체에는 기부할 수 없습니다.</strong></li>
+        <li>세액공제는 <strong>해당 과세기간의 결정세액을 한도</strong>로 하며, 한도를 넘는 금액은 <strong>다음 해로 이월되지 않습니다.</strong> 이 계산기는 사용자가 아는 결정세액을 한도로 보수적으로 계산합니다.</li>
+        <li>2026년 귀속 공제를 받으려면 <strong>2026년 12월 31일까지</strong> 기부·납입이 완료되어야 합니다.</li>
+      </ol>
+      <div class="share">
+        <button type="button" id="copy-link" class="btn btn-ghost">링크 복사</button>
+        <span id="copy-status" class="hint" role="status"></span>
+      </div>
+    </section>
+
+    <!-- A1 광고 슬롯 -->
+    <aside class="ad-slot" aria-label="광고">
+      <span class="ad-label">광고</span>
+      <ins class="adsbygoogle" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    </aside>
+
+    <!-- P1 연금저축·IRP 패널 -->
+    <section id="pension-panel" class="card" aria-labelledby="pension-h">
+      <h2 id="pension-h">연금저축 세액공제 계산 (IRP 포함)</h2>
+      <p class="gauge-label"><span>공제 대상 <strong id="p-eligible">—</strong></span><span>한도 <span id="p-cap">900만 원</span></span></p>
+      <progress id="p-gauge" max="9000000" value="0" aria-labelledby="pension-h">0%</progress>
+      <ul class="kv">
+        <li><span>공제율 (지방소득세 포함)</span><strong id="p-rate">—</strong></li>
+        <li><span>현재 세액공제</span><strong id="p-credit">—</strong></li>
+        <li><span>연금저축에 더 넣을 수 있는 금액</span><strong id="p-room-pension">—</strong></li>
+        <li><span>IRP 포함 남은 한도</span><strong id="p-room-total">—</strong></li>
+        <li class="em"><span>남은 한도를 채우면 추가 절세</span><strong id="p-add">—</strong></li>
+      </ul>
+      <p id="p-note" class="hint"></p>
+      <details class="exact">
+        <summary>IRP 한도 계산 근거 보기</summary>
+        <ul class="plain">
+          <li>연금저축은 연 600만 원까지만 공제돼요. 600만 원을 넘긴 금액은 공제 대상이 아니에요.</li>
+          <li>연금저축과 IRP(퇴직연금 본인 추가납입 포함)를 합쳐 연 900만 원까지 공제돼요. 900만 원을 채우려면 연금저축 600만 원을 넘는 부분은 IRP로 넣어야 해요.</li>
+          <li>공제율은 총급여 5,500만 원 이하 16.5%, 초과 13.2%예요(지방소득세 포함). 900만 원을 다 채우면 세금이 각각 약 148.5만 원, 118.8만 원 줄어요.</li>
+          <li>근거: 소득세법 제59조의3(연금계좌세액공제).</li>
+        </ul>
+      </details>
+    </section>
+
+    <!-- G1 12월 카드 가이드 -->
+    <section id="card-guide" class="card" aria-labelledby="card-h">
+      <h2 id="card-h">12월 카드 소득공제 가이드</h2>
+      <div class="field">
+        <label for="cardSpend">올해 카드·현금영수증 사용액 (만 원, 선택)</label>
+        <div class="with-unit">
+          <input id="cardSpend" name="cardSpend" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="모르면 비워 두세요" aria-describedby="cardSpend-msg" />
+          <span class="unit" aria-hidden="true">만 원</span>
+        </div>
+        <p id="cardSpend-msg" class="msg" role="alert"></p>
+      </div>
+      <ul class="kv">
+        <li><span>공제 문턱 (총급여의 25%)</span><strong id="c-threshold">—</strong></li>
+        <li><span>문턱까지 남은 금액</span><strong id="c-remaining">—</strong></li>
+        <li><span>문턱 초과 사용액</span><strong id="c-excess">—</strong></li>
+        <li><span>기본 공제 한도</span><strong id="c-limit">—</strong></li>
+      </ul>
+      <p class="tip"><strong>문턱까지는 신용카드, 문턱을 넘은 뒤에는 체크카드·현금영수증</strong>이 유리해요. 문턱은 공제율이 낮은 신용카드 사용액부터 채운 것으로 계산하거든요.</p>
+      <div class="table-wrap">
+        <table class="compare">
+          <caption>결제수단별 소득공제율과 1만 원당 소득공제 증가분</caption>
+          <thead><tr><th scope="col">결제수단</th><th scope="col">공제율</th><th scope="col">1만 원당 증가</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">신용카드</th><td>15%</td><td>1,500원</td></tr>
+            <tr><th scope="row">체크·직불·선불카드, 현금영수증</th><td>30%</td><td>3,000원</td></tr>
+            <tr><th scope="row">전통시장 · 대중교통</th><td>40%</td><td>4,000원</td></tr>
+            <tr><th scope="row">도서·공연·박물관·미술관·영화·수영장·체력단련장 <span class="small">(총급여 7,000만 원 이하)</span></th><td>30%</td><td>3,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="plain small">
+        <li>같은 100만 원을 체크카드로 쓰면 신용카드보다 소득공제가 15만 원 늘어요.</li>
+        <li>소득공제는 세액공제와 달라요. 과세표준 1,500만~3,000만 원 구간이면 카드 공제 100만 원 ≈ 세금 약 16.5만 원 절감이에요.</li>
+        <li>기본 한도는 총급여 7,000만 원 이하 300만 원, 초과 250만 원이에요. 전통시장·대중교통(7,000만 원 이하는 문화·체육 포함)은 합산 300만 원(초과자 200만 원) 추가 한도가 있어요.</li>
+      </ul>
+    </section>
+
+    <!-- L1 관련 링크 -->
+    <section id="links" class="card links" aria-labelledby="links-h">
+      <h2 id="links-h">더 알아보기</h2>
+      <ul class="link-list">
+        <li><a href="https://blog.naver.com/rejoice0809/224506075936" target="_blank" rel="noopener">2026 연말정산 12월 필수 체크리스트<span class="src">블로그</span></a></li>
+        <li><a href="https://blog.naver.com/rejoice0809/224506132077" target="_blank" rel="noopener">12월 고향사랑기부 네이버페이 이벤트 총정리<span class="src">블로그</span></a></li>
+        <li><a href="https://ilovegohyang.go.kr" target="_blank" rel="noopener">고향사랑e음 — 지자체별 답례품·기부하기<span class="src">공식</span></a></li>
+        <li><a href="https://www.wgive.kr" target="_blank" rel="noopener">위기브 — 민간 기부 플랫폼<span class="src">기부</span></a></li>
+        <li><a href="https://hometax.go.kr" target="_blank" rel="noopener">홈택스 — 연말정산 미리보기<span class="src">공식</span></a></li>
+      </ul>
+    </section>
+
+    <!-- F1 FAQ -->
+    <section id="faq" class="card" aria-labelledby="faq-h">
+      <h2 id="faq-h">2026 연말정산 환급액 계산기 자주 묻는 질문</h2>
+      <div class="faq">
+        <h3>고향사랑기부 20만원을 내면 세금을 얼마나 돌려받나요?</h3>
+        <p>2026년 1월 1일 이후 기부분부터 10만원까지는 전액, 10만원 초과 20만원 이하 구간은 44%(지방소득세 포함)가 세액공제됩니다. 20만원을 기부하면 14만4천원(10만원 + 10만원의 44%)이 공제되고, 답례품은 기부액의 30% 이내인 최대 6만원입니다. 다만 결정세액을 한도로 하며 초과분은 이월되지 않습니다.</p>
+        <h3>10만원과 20만원 중 어느 쪽이 유리한가요?</h3>
+        <p>원금 대비 효율은 10만원이 높습니다. 10만원은 세액공제 10만원과 답례품 3만원으로 총 13만원, 순혜택 3만원입니다. 20만원은 세액공제 14만4천원과 답례품 6만원으로 총 20만4천원, 순혜택 4천원입니다. 절대 혜택은 20만원이 크지만 20만원을 넘는 금액은 1만원당 4,650원만 돌아와 순손실이 됩니다.</p>
+        <h3>주민등록상 주소지 지자체에도 기부할 수 있나요?</h3>
+        <p>기부할 수 없습니다. 주민등록 기준 거주하는 광역자치단체와 기초자치단체 모두 제외되며, 그 밖의 지방자치단체에만 기부할 수 있습니다.</p>
+        <h3>연금저축과 IRP는 얼마까지 세액공제되나요?</h3>
+        <p>연금저축은 연 600만원, 연금저축과 IRP를 합산하면 연 900만원까지 공제됩니다. 총급여 5,500만원 이하는 16.5%, 초과는 13.2%(지방소득세 포함)입니다. 900만원을 모두 채우면 각각 148만5천원, 118만8천원의 세금이 줄어듭니다.</p>
+        <h3>2026년 12월 31일 이후에 납입하면 어떻게 되나요?</h3>
+        <p>2026년 귀속 세액공제를 받으려면 2026년 12월 31일까지 기부와 납입이 완료되어야 합니다. 2027년 1월 납입분은 2027년 귀속으로 넘어갑니다.</p>
+        <h3>결정세액이 적으면 세액공제를 못 받나요?</h3>
+        <p>세액공제는 결정세액을 한도로 하므로, 공제액이 결정세액보다 크면 결정세액까지만 줄어들고 남는 금액은 사라집니다. 고향사랑기부금과 연금계좌 공제 모두 다음 해로 이월되지 않습니다.</p>
+        <h3>신용카드 소득공제는 얼마부터 받을 수 있나요?</h3>
+        <p>총급여의 25%를 넘게 쓴 금액부터 공제됩니다. 초과분에 신용카드 15%, 체크카드·현금영수증 30%, 전통시장·대중교통 40%가 적용되며, 기본 한도는 총급여 7,000만원 이하 300만원, 초과 250만원입니다.</p>
+      </div>
+    </section>
+
+    <!-- A2 광고 슬롯 -->
+    <aside class="ad-slot" aria-label="광고">
+      <span class="ad-label">광고</span>
+      <ins class="adsbygoogle ad-fixed" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000000"></ins>
+    </aside>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <ol class="notices" start="5">
+      <li>답례품은 지방자치단체 조례에 따라 <strong>기부액의 30% 이내</strong>에서 제공되며, 지자체마다 금액·품목·사용 조건이 다릅니다.</li>
+      <li>지자체별 추가 이벤트(네이버페이 등)는 <strong>예산 소진·기간 변경으로 조기 종료</strong>될 수 있으니 기부 전 공식 공지를 확인하세요.</li>
+      <li>표시 금액은 <strong>원 단위 절사</strong>로 1~2원의 차이가 있을 수 있습니다.</li>
+    </ol>
+    <p class="small">특별재난지역 기부(20만 원 초과분 33%)는 이 계산기에 반영하지 않았어요. 근거: 조세특례제한법 제58조·제126조의2, 지방세특례제한법 제167조의2, 소득세법 제59조의3.</p>
+    <section id="privacy" aria-labelledby="privacy-h">
+      <h2 id="privacy-h" class="h-small">개인정보 처리 방침</h2>
+      <p class="small">입력값은 브라우저 안에서만 계산하고 서버로 보내지 않아요. 회원가입이 없고, 마지막 입력값 1건만 이 기기(localStorage)에 30일간 저장돼요. ‘입력 초기화’를 누르면 바로 지워져요. 쿠키는 광고(구글 애드센스)에서만 쓰일 수 있어요.</p>
+    </section>
+    <p class="small">면책: 이 페이지는 세무 상담이나 신고 대행이 아니에요. 실제 신고 전 홈택스·국세청 안내를 확인하세요.</p>
+  </div>
+</footer>
+</body>
+</html>

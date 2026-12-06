@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rejoice0809.github.io/product-work/sitemap.xml
