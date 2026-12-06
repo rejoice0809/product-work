@@ -1,3 +1,1 @@
-# 애드센스 승인 후 아래 줄의 주석을 풀고 실제 발행자 ID로 바꿔 배포하세요.
-# 실제 ID는 저장소에 커밋하지 않습니다.
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-3765909329940802, DIRECT, f08c47fec0942fa0

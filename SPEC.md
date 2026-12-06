@@ -486,8 +486,8 @@ function pensionRate(grossSalary) {
 
 - 슬롯 2개: **A1 결과 카드 바로 아래**, **A2 FAQ 아래**. 계산기 위·입력 폼 안에는 넣지 않는다.
 - 반응형 광고 1개 + 고정 300×250 1개. 한 화면에 3개 초과 금지.
-- 게시자 ID는 `ca-pub-XXXXXXXXXXXXXXXX`, 슬롯 ID는 `data-ad-slot="0000000000"` 플레이스홀더. **실제 ID는 저장소에 커밋하지 않고 배포 시 주입**한다.
-- `ads.txt` 파일에 발행자 ID 줄을 추가(주석 처리된 템플릿으로 커밋).
+- 게시자 ID는 `ca-pub-3765909329940802`(`index.html`의 `ads-client` 메타 태그·`<ins>` 두 곳). 슬롯 ID는 `data-ad-slot="0000000000"` 플레이스홀더 — 실제 슬롯 ID는 아직 미입력.
+- `ads.txt`에 `google.com, pub-3765909329940802, DIRECT, f08c47fec0942fa0` 한 줄이 실제로 응답된다.
 - 승인 전에는 `.ad-slot { display:none }` + `data-ads="off"`.
 - 광고를 버튼처럼 보이게 하는 배치, "광고" 라벨 없는 배치 금지.
 
@@ -597,7 +597,7 @@ function pensionRate(grossSalary) {
 │  └─ og.png           # 1200×630
 ├─ robots.txt
 ├─ sitemap.xml
-├─ ads.txt             # 발행자 ID 템플릿(주석)
+├─ ads.txt             # 발행자 ID (pub-3765909329940802)
 ├─ README.md           # (선택) 로컬 실행·배포 3줄
 └─ .gitignore
 ```
