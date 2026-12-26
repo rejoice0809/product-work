@@ -498,7 +498,7 @@ function pensionRate(grossSalary) {
 | 블로그 1 | https://blog.naver.com/rejoice0809/224506075936 | 2026 연말정산 12월 필수 체크리스트 |
 | 블로그 2 | https://blog.naver.com/rejoice0809/224506132077 | 12월 고향사랑기부 네이버페이 이벤트 총정리 |
 | 고향사랑e음 | https://ilovegohyang.go.kr | 지자체별 답례품·기부하기 |
-| 위기브 | https://www.wgive.kr | 민간 기부 플랫폼 |
+| 위기브 | https://www.wegive.co.kr | 민간 기부 플랫폼 |
 | 홈택스 | https://hometax.go.kr | 연말정산 미리보기 |
 
 - 외부 링크는 `target="_blank" rel="noopener"`. 블로그 링크는 `rel="noopener"`만(광고·제휴 아님).
